@@ -48,7 +48,5 @@ message = f"You are {age} years old."
 print(message) # You are 25 years old.
 
 
-# list 列表
-bicycles = ['trek', 'cannondale', 'redline', 'specialized']
-print(bicycles) # ['trek', 'cannondale', 'redline', 'specialized']
-print(bicycles[0]) # trek
+
+
